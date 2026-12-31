@@ -2,9 +2,9 @@
 
 **English** · [العربية ↓](#arabic)
 
-Not textbook examples. Three defects in a working WhatsApp appointment-booking system
-(.NET 8 + PostgreSQL), each of which reached the end user as something false. For each
-one: the symptom, the cause, the fix, and the test that proves it.
+Not textbook examples. Three defects in a working WhatsApp appointment-booking system (.NET 8 + PostgreSQL), each of which reached the end user as something false. For each one: the symptom, the cause, the fix, and the test that proves it.
+
+This repository is the write-up, not the code. The booking system itself is private; I can walk you through any part of it.
 
 ---
 
